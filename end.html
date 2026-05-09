@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thank You</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.box{margin-top:80px;padding:20px;}
+.signature{margin-top:25px;color:#ffd700;font-size:18px;}
+p{color:white;opacity:0.9;line-height:1.6;}
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<div class="box fade">
+
+<h1>💖 Thank You</h1>
+
+<p>
+"Do dil mil rahe hain, khamoshi mein kahin,<br>
+Amit ❤️ Neha ki kahani bani haseen..."
+</p>
+
+<h2>Aakash ❤️ Garima</h2>
+
+<p>
+👨‍👩‍👧 Groom Family: Saini Family (Bhavik, Lavish, Mayra, Ragvii)<br>
+👨‍👩‍👧 Bride Family: Sharma Family (Bhavik, Ishu, Sanju, Nidhi)
+</p>
+
+<p>Aap sabhi ke pyaar aur blessings ke saath 💫</p>
+
+<div class="signature">
+✨ Created with ❤️ by Jeet Saini ✨
+</div>
+
+</div>
+
+<script>
+for(let i=0;i<30;i++){
+let f=document.createElement("div");
+f.className="flower";
+f.style.left=Math.random()*100+"%";
+f.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(f);
+
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"%";
+h.style.animationDuration=(4+Math.random()*6)+"s";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>

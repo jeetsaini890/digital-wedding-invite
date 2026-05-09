@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Details</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<div class="fade">
+
+<h1>📅 Wedding Events</h1>
+
+<!-- 🎉 PARTY -->
+<div class="card">
+<h2>🎉 Party Night</h2>
+<p>10 July | 7:00 PM</p>
+<p>📍 CJP-2 house no.126, New shilampur, Delhi</p>
+<button onclick="window.open('https://maps.app.goo.gl/ZzUYB41kxsptZ1vP6?g_st=aw')">View Map</button>
+</div>
+
+<!-- 🌿 HALDI -->
+<div class="card">
+<h2>🌿 Haldi Ceremony</h2>
+<p>10 July | 11:00 AM</p>
+<p>📍 Home / Farm House</p>
+<button onclick="window.open('https://maps.app.goo.gl/ZzUYB41kxsptZ1vP6?g_st=aw')">View Map</button>
+</div>
+
+<!-- 💛 MEHNDI -->
+<div class="card">
+<h2>💛 Mehndi Ceremony</h2>
+<p>10 July | 7:00 PM</p>
+<p>📍 HOME</p>
+<button onclick="window.open('https://maps.app.goo.gl/ZzUYB41kxsptZ1vP6?g_st=aw')">View Map</button>
+</div>
+
+<!-- 🪔 CHAAK -->
+<div class="card">
+<h2>🪔 Chaak Ceremony</h2>
+<p>11 July | Evening</p>
+<p>📍 Residence</p>
+<button onclick="window.open('https://maps.app.goo.gl/ZzUYB41kxsptZ1vP6?g_st=aw')">View Map</button>
+</div>
+
+<!-- 🥘 BHAAT -->
+<div class="card">
+<h2>🥘 Bhaat Ceremony</h2>
+<p>11 July | Evening</p>
+<p>📍 Family Home</p>
+<button onclick="window.open('https://maps.app.goo.gl/ZzUYB41kxsptZ1vP6?g_st=aw')">View Map</button>
+</div>
+
+<!-- 🚩 BARAT -->
+<div class="card">
+<h2>🚩 Barat & Wedding</h2>
+<p>12 July | 3:00 PM</p>
+<p>📍 Saini chopal ward no.14, kharkhoda, sonipat</p>
+<button onclick="window.open('https://maps.google.com')">View Map</button>
+</div>
+
+<button onclick="next()">Next</button>
+
+</div>
+
+<script>
+function next(){
+window.location.href="end.html";
+}
+
+/* ANIMATION */
+for(let i=0;i<25;i++){
+let f=document.createElement("div");
+f.className="flower";
+f.style.left=Math.random()*100+"%";
+f.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(f);
+
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"%";
+h.style.animationDuration=(4+Math.random()*6)+"s";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
